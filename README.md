@@ -9,7 +9,7 @@
 
 ![效果](assets/sample.jpg)
 
-> 上面的图都是程序生成的原图，不是手写。
+
 
 **不想装 Python？** 下载 [Release](https://github.com/JIMES-RM/handwriting-v3/releases/latest) 里的 Windows 免安装包（38 MB），解压双击 `手写模拟器v3.exe` 即可。
 
@@ -108,6 +108,7 @@ python cli.py -t 稿子.txt -b Background/背景1.jpg --seed 42
 - `Background/` 的纸张照片请用自己拍的；
 
 找到字体后直接丢进 `Fonts/`，重开程序即可在「字体」页勾选。
+推荐一个字体网站：https://www.fonts.net.cn/fonts-zh/tag-shouxie2-1.html
 
 ## 相关
 
