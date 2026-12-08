@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# 运行时产物
+Output/
+Temp/*
+!Temp/.gitkeep
+
+# 字体与纸张照片不入库
+Fonts/*
+!Fonts/README.md
+Background/*
+!Background/README.md
+Example/*
+Parameter/Users/
+
+# 打包产物
+*.exe
+*.whl
+*.zip
+build/
+dist/
